@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="RestAPIBestPractices.Application/RestAPIBestPractices.Application.csproj" />
+  <Project Path="RestAPIBestPractices.Domain/RestAPIBestPractices.Domain.csproj" />
+  <Project Path="RestAPIBestPractices.Infrastructure/RestAPIBestPractices.Infrastructure.csproj" />
+  <Project Path="RestAPIBestPractices/RestAPIBestPractices.csproj" />
+</Solution>
