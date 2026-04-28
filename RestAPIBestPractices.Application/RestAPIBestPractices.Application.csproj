@@ -4,6 +4,10 @@
     <ProjectReference Include="..\RestAPIBestPractices.Domain\RestAPIBestPractices.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Interfaces\Repositories\" />
+  </ItemGroup>
+
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>

@@ -1,9 +1,9 @@
 using Microsoft.EntityFrameworkCore;
 using RestAPIBestPractices.Infrastructure.Data;
 using RestAPIBestPractices.Infrastructure.Repositories;
-using RestAPIBestPractices.Application.Interfaces.Repositories;
 using RestAPIBestPractices.Application.Interfaces.Services;
 using RestAPIBestPractices.Application.Services;
+using RestAPIBestPractices.Domain.Interfaces.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 

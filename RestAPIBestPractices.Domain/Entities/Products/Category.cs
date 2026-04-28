@@ -4,14 +4,22 @@ using System.Text;
 
 namespace RestAPIBestPractices.Domain.Entities.Products
 {
-    public class Category
+    public class Category : BaseEntity
     {
-        public int Id { get; set; }
+        public Category() : base()
+        {
+                
+        }
+
+        public Category(int id) : base(id)
+        {
+
+        }
+
         public string Name { get; set; }
 
         public ICollection<SubCategory> Children { get; set; }
 
         public bool IsActive { get; set; }
-        public DateTime CreatedAt { get; set; }
     }
 }
