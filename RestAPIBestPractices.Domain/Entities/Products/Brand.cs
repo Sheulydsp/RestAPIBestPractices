@@ -4,13 +4,20 @@ using System.Text;
 
 namespace RestAPIBestPractices.Domain.Entities.Products
 {
-    public class Brand
+    public class Brand : BaseEntity
     {
-        public int Id { get; set; }
+        public Brand() : base()
+        {
+        }
+
+        public Brand(int id) : base(id)
+        {
+        }
+
         public string Name { get; set; }
         public string LogoUrl { get; set; }
 
-        public int? ParentSubCategoryId { get; set; } // for nested categories
+        public int? ParentSubCategoryId { get; set; }
         public SubCategory ParentSubCategory { get; set; }
 
         public bool IsActive { get; set; }

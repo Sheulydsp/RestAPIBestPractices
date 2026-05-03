@@ -1,7 +1,7 @@
 using RestAPIBestPractices.Application.Interfaces.Services;
 using RestAPIBestPractices.Application.DTOs;
 using RestAPIBestPractices.Domain.Entities.Products;
-using RestAPIBestPractices.Domain.Interfaces.Repositories;
+using RestAPIBestPractices.Domain.Interfaces;
 
 namespace RestAPIBestPractices.Application.Services;
 
