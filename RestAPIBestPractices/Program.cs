@@ -3,7 +3,7 @@ using RestAPIBestPractices.Infrastructure.Data;
 using RestAPIBestPractices.Infrastructure.Repositories;
 using RestAPIBestPractices.Application.Interfaces.Services;
 using RestAPIBestPractices.Application.Services;
-using RestAPIBestPractices.Domain.Interfaces.Repositories;
+using RestAPIBestPractices.Domain.Interfaces;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -21,9 +21,13 @@ builder.Services.AddDbContext<AppDbContext>(options =>
 
 // Register Repository
 builder.Services.AddScoped<ICategoryRepository, CategoryRepository>();
+builder.Services.AddScoped<ISubCategoryRepository, SubCategoryRepository>();
+builder.Services.AddScoped<IBrandRepository, BrandRepository>();
 
 // Register Service
 builder.Services.AddScoped<ICategoryService, CategoryService>();
+builder.Services.AddScoped<ISubCategoryService, SubCategoryService>();
+builder.Services.AddScoped<IBrandService, BrandService>();
 
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 //builder.Services.AddOpenApi();
